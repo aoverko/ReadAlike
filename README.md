@@ -1,2 +1,9 @@
 # ReadAlike
-Machine Learning Term Project that recommends new books based on the user's most recently read genre.
+Machine Learning term project that recommends a book similar to one that the user previously read.
+
+### Key Information
+* Gaussian Mixture Model used to cluster data according to book genres
+* Soft clustering approach in case a book fits into an intersection of clusters
+* Note: predictors for this model only include the Main Genre and Rating
+* (Sub-Genres had to be dropped as their encoding made the process too computationally heavy)
+* Calculates the recommendation using Euclidean Distances
